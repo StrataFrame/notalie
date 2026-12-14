@@ -1,0 +1,442 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#121212">
+    <meta name="description" content="Portal: Not a Lie — Un projet de modding Portal en développement.">
+
+    <title>Portal: Not a Lie</title>
+
+    <link rel="icon" href="https://i.postimg.cc/X73vBcjp/portal2logo-%281%29.png">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+
+    <!-- JavaScript -->
+    <script src="js/main.js" defer></script>
+    <script src="js/portal" defer></script>
+    <script src="js/status.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Effet lumineux de la souris -->
+    <div id="cursor-glow"></div>
+
+    <!-- NAVIGATION -->
+    <header class="navbar">
+
+        <a href="#accueil" class="logo">
+            <img
+                src="https://i.postimg.cc/X73vBcjp/portal2logo-%281%29.png"
+                alt="Logo Portal"
+            >
+            <span>PORTAL: NOT A LIE</span>
+        </a>
+
+        <button
+            class="menu-toggle"
+            id="menu-toggle"
+            aria-label="Ouvrir le menu"
+            aria-expanded="false"
+        >
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav id="navigation">
+            <a href="#accueil">Accueil</a>
+            <a href="#apropos">À propos</a>
+            <a href="#projet">Le projet</a>
+            <a href="#faq">FAQ</a>
+
+            <a
+                href="https://discord.gg/xkBsEkkxrw"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                Discord
+            </a>
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <!-- ACCUEIL -->
+        <section class="hero" id="accueil">
+
+            <div class="hero-overlay"></div>
+
+            <div class="hero-content">
+
+                <p class="hero-label reveal">
+                    UN PROJET DE MODDING PORTAL
+                </p>
+
+                <h1 class="reveal">
+                    PORTAL: NOT A LIE
+                </h1>
+
+                <p class="hero-description reveal">
+                    Une nouvelle expérience dans l'univers de Portal.
+                    Un projet indépendant actuellement en développement.
+                </p>
+
+                <div class="hero-buttons reveal">
+
+                    <a
+                        href="https://discord.gg/xkBsEkkxrw"
+                        class="button button-primary"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        Rejoindre le Discord
+                    </a>
+
+                    <a
+                        href="https://github.com/StrataFrame"
+                        class="button button-secondary"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        GitHub
+                    </a>
+
+                </div>
+
+                <div class="scroll-indicator">
+                    <span>Défiler pour découvrir</span>
+                    <span class="scroll-arrow">↓</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- À PROPOS -->
+        <section class="section" id="apropos">
+
+            <div class="container reveal">
+
+                <p class="section-label">
+                    PRÉSENTATION
+                </p>
+
+                <h2>À propos du projet</h2>
+
+                <p class="section-description">
+                    Portal: Not a Lie est un projet de modding indépendant
+                    inspiré de l'univers de Portal.
+                    L'objectif est de proposer une expérience originale,
+                    tout en conservant l'esprit de la série.
+                </p>
+
+                <p class="section-description">
+                    Le projet est actuellement en développement.
+                    Plusieurs choix techniques restent à déterminer.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- LE PROJET -->
+        <section class="section section-dark" id="projet">
+
+            <div class="container">
+
+                <div class="reveal">
+
+                    <p class="section-label">
+                        DÉVELOPPEMENT
+                    </p>
+
+                    <h2>Le projet</h2>
+
+                    <p class="section-description">
+                        Voici quelques informations sur les technologies
+                        et les fonctionnalités envisagées.
+                    </p>
+
+                </div>
+
+
+                <div class="project-grid">
+
+                    <article class="project-card reveal">
+
+                        <div class="card-icon">⚙</div>
+
+                        <h3>Moteur de jeu</h3>
+
+                        <p>
+                            Le moteur de jeu n'a pas encore été choisi.
+                            Plusieurs possibilités sont à l'étude.
+                        </p>
+
+                        <span class="status-badge">
+                            À déterminer
+                        </span>
+
+                    </article>
+
+
+                    <article class="project-card reveal">
+
+                        <div class="card-icon">▣</div>
+
+                        <h3>Panorama UI</h3>
+
+                        <p>
+                            L'utilisation de Panorama UI dépendra du moteur
+                            choisi et de sa compatibilité.
+                        </p>
+
+                        <span class="status-badge">
+                            À confirmer
+                        </span>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ÉTAT DU DÉVELOPPEMENT -->
+        <section class="section" id="developpement">
+
+            <div class="container reveal">
+
+                <p class="section-label">
+                    APERÇU TECHNIQUE
+                </p>
+
+                <h2>État du développement</h2>
+
+                <div class="status-panel">
+
+                    <div class="status-line">
+                        <span>État général</span>
+                        <span class="status-value" id="development-status">
+                            En développement
+                        </span>
+                    </div>
+
+                    <div class="status-line">
+                        <span>Moteur de jeu</span>
+                        <span class="status-value" id="engine-status">
+                            À déterminer
+                        </span>
+                    </div>
+
+                    <div class="status-line">
+                        <span>Panorama UI</span>
+                        <span class="status-value" id="panorama-status">
+                            À confirmer
+                        </span>
+                    </div>
+
+                    <div class="status-line">
+                        <span>Shaders</span>
+                        <span class="status-value" id="shaders-status">
+                            À confirmer
+                        </span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FAQ -->
+        <section class="section" id="faq">
+
+            <div class="container">
+
+                <div class="reveal">
+
+                    <p class="section-label">
+                        QUESTIONS FRÉQUENTES
+                    </p>
+
+                    <h2>FAQ</h2>
+
+                </div>
+
+
+                <div class="faq-list">
+
+                    <details class="faq-item reveal">
+
+                        <summary>
+                            Quand le mod sortira-t-il ?
+                        </summary>
+
+                        <div class="faq-answer">
+                            <div class="faq-answer-inner">
+                                <p>
+                                    Aucune date de sortie n'est annoncée
+                                    pour le moment. Le projet est toujours
+                                    en développement.
+                                </p>
+                            </div>
+                        </div>
+
+                    </details>
+
+
+                    <details class="faq-item reveal">
+
+                        <summary>
+                            Le mod sera-t-il gratuit ?
+                        </summary>
+
+                        <div class="faq-answer">
+                            <div class="faq-answer-inner">
+                                <p>
+                                    Le projet est développé comme un mod
+                                    indépendant. Les informations concernant
+                                    sa distribution seront communiquées
+                                    ultérieurement.
+                                </p>
+                            </div>
+                        </div>
+
+                    </details>
+
+
+                    <details class="faq-item reveal">
+
+                        <summary>
+                            Quel moteur de jeu sera utilisé ?
+                        </summary>
+
+                        <div class="faq-answer">
+                            <div class="faq-answer-inner">
+                                <p>
+                                    Le choix du moteur n'est pas encore
+                                    définitif. Plusieurs solutions sont
+                                    actuellement étudiées.
+                                </p>
+                            </div>
+                        </div>
+
+                    </details>
+
+
+                    <details class="faq-item reveal">
+
+                        <summary>
+                            Le mod utilisera-t-il Panorama UI ?
+                        </summary>
+
+                        <div class="faq-answer">
+                            <div class="faq-answer-inner">
+                                <p>
+                                    Ce n'est pas encore confirmé. Cela
+                                    dépendra du moteur finalement sélectionné.
+                                </p>
+                            </div>
+                        </div>
+
+                    </details>
+
+
+                    <details class="faq-item reveal">
+
+                        <summary>
+                            Y aura-t-il des améliorations graphiques ?
+                        </summary>
+
+                        <div class="faq-answer">
+                            <div class="faq-answer-inner">
+                                <p>
+                                    Des améliorations visuelles et des shaders
+                                    sont envisagés, mais rien n'est encore
+                                    confirmé.
+                                </p>
+                            </div>
+                        </div>
+
+                    </details>
+
+
+                    <details class="faq-item reveal">
+
+                        <summary>
+                            Peut-on participer au projet ?
+                        </summary>
+
+                        <div class="faq-answer">
+                            <div class="faq-answer-inner">
+                                <p>
+                                    Tu peux rejoindre le Discord pour suivre
+                                    le développement et discuter du projet.
+                                </p>
+                            </div>
+                        </div>
+
+                    </details>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <p class="footer-title">
+                PORTAL: NOT A LIE
+            </p>
+
+            <div class="footer-links">
+
+                <a
+                    href="https://github.com/StrataFrame"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    GitHub
+                </a>
+
+                <a
+                    href="https://discord.gg/xkBsEkkxrw"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    Discord
+                </a>
+
+            </div>
+
+            <p class="copyright">
+                Projet indépendant de fans, non affilié à Valve.
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
